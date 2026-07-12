@@ -11,7 +11,7 @@ to housing segregation patterns to urban heat.
 
 **Published:** "[Modular Polyvocality: Community Detection and Semantic Analysis of Civil Society Discourse in English-Language #MahsaAmini Twitter Networks]" — *Social Science Computer Review* (SAGE, Q1),
 a computational discourse analysis of the #MahsaAmini Twitter movement.
-[Read it →]((https://doi.org/10.1177/08944393261460815))
+[Read it →]([link-to-paper](https://doi.org/10.1177/08944393261460815))
 
 **Currently:** applying to PhD programs in computational social science /
 digital geography, developing the *Citizen Spatial Narratives Framework* —
